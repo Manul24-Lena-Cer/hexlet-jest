@@ -1,0 +1,22 @@
+{
+  "name": "hexlet-jest",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "«Hexlet Jest practice: unit tests for JavaScript functions» ",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "jest",
+    "practice",
+    "hexlet"
+  ],
+  "author": "Lena (Manul24-Lena-Cer)",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
+
+ 
