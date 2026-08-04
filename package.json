@@ -5,7 +5,7 @@
   "description": "«Hexlet Jest practice: unit tests for JavaScript functions» ",
   "main": "index.js",
   "scripts": {
-    "test": "jest"
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
   },
   "keywords": [
     "jest",
@@ -18,5 +18,3 @@
     "jest": "^30.3.0"
   }
 }
-
- 
